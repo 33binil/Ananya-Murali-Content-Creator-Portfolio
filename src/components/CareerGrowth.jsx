@@ -42,7 +42,7 @@ export default function CareerGrowth() {
     >
       <div
         ref={ref}
-        className={`reveal-section ${isVisible ? 'is-visible' : ''} mx-auto max-w-[1360px] px-4 sm:px-6 pt-6 pb-16 sm:pb-20`}
+        className={`reveal-section ${isVisible ? 'is-visible' : ''} w-full px-4 sm:px-6 lg:px-8 pt-6 pb-16 sm:pb-20`}
       >
         <h2
           id="career-growth-heading"

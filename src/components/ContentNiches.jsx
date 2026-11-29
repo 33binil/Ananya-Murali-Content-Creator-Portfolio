@@ -29,7 +29,7 @@ export default function ContentNiches() {
     >
       <div
         ref={ref}
-        className={`reveal-section ${isVisible ? 'is-visible' : ''} mx-auto max-w-[1360px] px-4 sm:px-6 py-14 sm:py-20`}
+        className={`reveal-section ${isVisible ? 'is-visible' : ''} w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-20`}
       >
         <h2
           id="niches-heading"

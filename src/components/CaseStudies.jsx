@@ -37,7 +37,7 @@ export default function CaseStudies() {
     >
       <div
         ref={ref}
-        className={`reveal-section ${isVisible ? 'is-visible' : ''} mx-auto max-w-[1360px] px-4 sm:px-6 pt-14 sm:pt-20 pb-10 sm:pb-14`}
+        className={`reveal-section ${isVisible ? 'is-visible' : ''} w-full px-4 sm:px-6 lg:px-8 pt-14 sm:pt-20 pb-10 sm:pb-14`}
       >
         {/* Header block with #case-study anchor */}
         <div id="case-study" className="scroll-mt-20 text-center">

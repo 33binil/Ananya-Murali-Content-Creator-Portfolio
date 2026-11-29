@@ -1,6 +1,14 @@
 @import "tailwindcss";
 @config "../tailwind.config.js";
 
+@font-face {
+  font-family: "Gondens";
+  src: url("/fonts/Gondens.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
 @theme {
   --color-cream: #ECDC9E;
   --color-periwinkle: #5A6EA8;
@@ -8,6 +16,7 @@
   --color-pageBg: #FCF5E3;
   --font-sans: "Poppins", system-ui, sans-serif;
   --font-condensed: "Anton", Impact, sans-serif;
+  --font-hero: "Gondens", "Anton", Impact, sans-serif;
   --font-handwriting: "Caveat", cursive;
 }
 

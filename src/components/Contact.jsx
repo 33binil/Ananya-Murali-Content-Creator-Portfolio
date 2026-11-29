@@ -21,7 +21,7 @@ export default function Contact() {
     >
       <div
         ref={ref}
-        className={`reveal-section ${isVisible ? 'is-visible' : ''} mx-auto max-w-[1360px] px-4 sm:px-6 py-14 sm:py-18`}
+        className={`reveal-section ${isVisible ? 'is-visible' : ''} w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-18`}
       >
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-8">
           <div>

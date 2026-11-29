@@ -13,6 +13,7 @@ export default function ImagePlaceholder({
   shape = 'rect',
   compact = false,
   transparent = false,
+  flushBottom = false,
   className = '',
   imgClassName = '',
 }) {
@@ -20,7 +21,13 @@ export default function ImagePlaceholder({
   const showImage = Boolean(src) && !hasError;
 
   const shapeClasses =
-    shape === 'arch' ? 'rounded-t-full rounded-b-[4px]' : 'rounded-[4px]';
+    shape === 'arch'
+      ? flushBottom
+        ? 'rounded-t-full rounded-b-none'
+        : 'rounded-t-full rounded-b-[4px]'
+      : flushBottom
+        ? 'rounded-t-[4px] rounded-b-none'
+        : 'rounded-[4px]';
 
   if (showImage) {
     return (

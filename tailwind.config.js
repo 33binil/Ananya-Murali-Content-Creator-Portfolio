@@ -12,6 +12,7 @@ export default {
       fontFamily: {
         sans: ['Poppins', 'system-ui', 'sans-serif'],
         condensed: ['Anton', 'Impact', 'sans-serif'],
+        hero: ['Gondens', 'Anton', 'Impact', 'sans-serif'],
         handwriting: ['Caveat', 'cursive'],
       },
     },

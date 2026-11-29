@@ -17,12 +17,13 @@ export default function About() {
 
   return (
     <section
+      id="about"
       aria-labelledby="about-heading"
-      className="w-full bg-[#5A6EA8] text-[#ECDC9E]"
+      className="scroll-mt-16 w-full bg-[#5A6EA8] text-[#ECDC9E]"
     >
       <div
         ref={ref}
-        className={`reveal-section ${isVisible ? 'is-visible' : ''} mx-auto max-w-[1360px] px-4 sm:px-6 py-14 sm:py-20`}
+        className={`reveal-section ${isVisible ? 'is-visible' : ''} w-full px-4 sm:px-6 lg:px-8 py-14 sm:py-20`}
       >
         <div className="grid grid-cols-1 md:grid-cols-12 gap-10 md:gap-8 lg:gap-12 items-center">
           {/* Left column: bio, stats, worked with strip */}
